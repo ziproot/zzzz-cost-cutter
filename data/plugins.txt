@@ -1,0 +1,100 @@
+# Bunsen Burner
+outfit "Bunsen Burner"
+    cost "142500"
+outfit "Bunsen Burner Turret"
+    cost "355000"
+outfit "Bunsen Torch"
+    cost "17500"
+outfit "Bunsen_Torch"
+    cost "21000"
+
+# Costly Drives
+outfit "Hyperdrive"
+    cost "200000"
+outfit "Jump Drive (Broken)"
+    cost "100000"
+outfit "Scram Drive"
+    cost "360000"
+outfit "Jump Drive"
+    cost "4000000"
+
+# DAIS
+ship "Erinys"
+    attributes
+        cost "2225000"
+ship "Hydrargyrum"
+    attributes
+        cost "612500"
+ship "Lindwurm"
+    attributes
+        cost "1800000"
+ship "Hekla Dora"
+    attributes
+        cost "1680000"
+ship "Hekla Vaba"
+    attributes
+        cost "1680000"
+ship "Moonbeam"
+    attributes
+        cost "8225000"
+ship "Moonbeam of the Serrated Blade"
+    attributes
+        cost "12000000"
+ship "Reflection"
+    attributes
+        cost "4100014"
+ship "Marauder Reflection"
+    attributes
+        cost "7000007"
+ship "Rime Branch"
+    attributes
+        cost "9875000"
+
+# Korunak Defense Drones
+ship "Class Q Freighter"
+    attributes
+        cost "6700000"
+ship "Defense Drone"
+    attributes
+        cost "15000"
+ship "Freighter DCM"
+    attributes
+        cost "450000"
+ship "Nock"
+    attributes
+        cost "33000"
+ship "Super Nock"
+    attributes
+        cost "63000"
+
+
+# Main Plot Plus
+ship "Science Drone (Purchasable)"
+    attributes
+        cost "6250"
+outfit "Nuclear Missile"
+    cost "50000"
+outfit "Nuclear Missile (Augmented)"
+    cost "75000"
+outfit "Nuclear Installation Chip"
+    cost "25000"
+outfit "Nuclear Launch Bay"
+    cost "500000"
+outfit "Nuclear Launch Bay (LowerDamage)"
+    cost "500000"
+outfit "Nuclear Launch Bay (EvenLowerDamage)"
+    cost "500000"
+
+# Solar Sails
+outfit "Solar Drive (Huge)"
+    cost "349500"
+outfit "Solar Drive (Large)"
+    cost "148000"
+outfit "Solar Drive (Small)"
+    cost "63000"
+outfit "Solar Sail (Huge)"
+    cost "122500"
+outfit "Solar Sail (Large)"
+    cost "61000"
+outfit "Solar Sail (Small)"
+    cost "19200"

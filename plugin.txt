@@ -1,0 +1,7 @@
+name "No More Inflation"
+about "The hyperdrive, scram drive, and Jump Drive is four times is expensive. The nuclear missile is 20 times less expensive. All other outfit and ship prices are half as expensive."
+dependencies
+    "game version" "0.10.15"
+    optional
+        "DAIS"
+        "Main Plot Plus"
